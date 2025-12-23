@@ -1,0 +1,10 @@
+python-telegram-bot
+flask
+requests
+psutil
+protobuf
+python-cfonts
+aiohttp
+pycryptodome
+urllib3
+pytz
